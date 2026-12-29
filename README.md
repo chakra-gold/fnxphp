@@ -3,6 +3,12 @@ fnxphp
 
 Fnx is a PHP framework similar to zend framework, which is written in c and built as PHP extension
 
+## Recap (2011 to 2014)
+
+- Fnx is an MVC framework written in C and loaded as a PHP extension: application and bootstrap, dispatcher, router (simple, static, map, regex, rewrite and supervar routes), request and response (HTTP and CLI), controllers, actions, views, plugins, config (INI and simple), registry, loader and session.
+- The code dates from 2011 and 2012; version 1.8.10 (`package.xml`, release 2012-05-07, state beta) was imported into git on 2014-06-03.
+- Status: unmaintained. No code changes since 2014-06-03; the only later commit is a one-line README edit on 2021-02-15. It targets the PHP 5 extension API (`package.xml` asks for PHP 5.2.0 to 5.4.0); it was never updated for PHP 7 or 8. See [`CHANGELOG.md`](CHANGELOG.md).
+
 
 ## Installing on *nix
 
@@ -13,7 +19,7 @@ $ make && make install
 ```
 
 ## Requirement
-- PHP 5.2 +
+- PHP 5.2 to 5.4 (as declared in `package.xml`)
 
 ### Apache Rewrite rules
 
